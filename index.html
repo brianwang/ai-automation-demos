@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Andy Wang — AI Automation Demos</title>
+<meta name="description" content="Two working AI automation demos: a lead engine and an inbox triage.">
+<style>
+  :root{--bg:#0b0f14;--card:#121922;--text:#e8eef6;--muted:#9fb0c3;--accent:#ff6b2c;--line:#223041}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--text);line-height:1.6;
+       font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif}
+  .wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+  header{padding:26px 0;border-bottom:1px solid var(--line)}
+  .brand{font-weight:800;letter-spacing:.2px}
+  .hero{padding:56px 0 24px}
+  h1{font-size:clamp(2rem,5vw,3rem);line-height:1.1;margin:0 0 12px}
+  .sub{color:var(--muted);font-size:1.1rem;max-width:700px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:20px 0}
+  .card h2{margin:0 0 6px;font-size:1.35rem}
+  .meta{color:var(--muted);font-size:.9rem;margin-bottom:14px}
+  video{width:100%;border-radius:12px;background:#000;display:block}
+  ul{padding-left:20px;color:var(--muted)}
+  a{color:var(--accent)}
+  footer{padding:34px 0;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);margin-top:24px}
+</style>
+</head>
+<body>
+<header><div class="wrap brand">Andy Wang · AI Automation</div></header>
+<main class="wrap">
+  <section class="hero">
+    <h1>Two workflows I built, end to end.</h1>
+    <p class="sub">Lead extraction and inbox triage for B2B sales teams. Python, Playwright,
+      LLM/RAG, n8n/Make, Microsoft 365.</p>
+  </section>
+
+  <section class="card">
+    <h2>Lead Engine — messy CSV → prioritized list</h2>
+    <div class="meta">20 rows → 18 unique → scored and ranked in one run</div>
+    <video controls playsinline preload="metadata" poster="videos/lead-poster.png">
+      <source src="videos/lead-engine.mp4" type="video/mp4">
+    </video>
+    <ul>
+      <li>Dedupe by normalized email</li>
+      <li>Score by deal size, source, status, state, and recency</li>
+      <li>Daily prioritized list + one-page report</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Inbox Triage — speed-to-lead</h2>
+    <div class="meta">6 emails → classified, scored, drafted</div>
+    <video controls playsinline preload="metadata" poster="videos/triage-poster.png">
+      <source src="videos/inbox-triage.mp4" type="video/mp4">
+    </video>
+    <ul>
+      <li>Classify source and intent</li>
+      <li>Score priority; HIGH leads get an instant acknowledgment</li>
+      <li>Draft replies for human review (Draft Mode)</li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>About</h2>
+    <p class="sub">18+ years in software. Founded and led a 10-person tech company; shipped a live
+      multilingual SaaS (pictool.pro) and 20+ production automations. Open source:
+      <a href="https://github.com/brianwang">github.com/brianwang</a>.</p>
+    <p><a href="https://upwork.com/freelancers/~01505b3761ee0628da">Upwork</a> ·
+       <a href="https://github.com/brianwang">GitHub</a> ·
+       <a href="https://pictool.pro">pictool.pro</a></p>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Andy Wang · Shanghai, China</div></footer>
+</body>
+</html>
